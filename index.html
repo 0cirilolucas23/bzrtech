@@ -44,10 +44,7 @@
 
 <div class="page">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-
-    <!-- NAV dentro do hero -->
+  <!-- ============ NAVBAR (fixo + centralizado) ============ -->
     <header class="topbar">
      <div class="topbar-inner">
       <svg class="logo-nav" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418.858 163.513">
@@ -67,6 +64,9 @@
       </a>
      </div>
     </header>
+  <section class="hero">
+
+    
 
     <div class="hero-base"></div>
     <div class="hero-grid"></div>
@@ -74,7 +74,7 @@
     <div class="inner hero-inner">
       <div class="hero-img hero-img-slot">FOTO · técnico consertando dentro do carro</div>
       <div class="hero-text">
-        <p class="eyebrow">Técnico vai até você</p>
+      
         <h1>Seu iPhone consertado <span class="accent-serif">sem sair</span> de onde você está</h1>
         <p class="sub">Manda o problema pelo WhatsApp. Eu vou até você, pego o aparelho e conserto ali mesmo, no carro. Rápido, sem precisar deixar o iPhone em loja nenhuma.</p>
         <div class="hero-cta">
@@ -92,20 +92,32 @@
     </div>
   </section>
 
-  <!-- ============ (a detalhar) COMO FUNCIONA ============ -->
-  <section>
-    <div class="inner">
-      <p class="eyebrow">Como funciona</p>
-      <h2 style="font-size:2rem;">Do WhatsApp ao iPhone pronto</h2>
-      <div class="ph-neutral">seção a detalhar em seguida</div>
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="section-como">
+    <div class="inner inner-2col">
+      <div class="col-header">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do WhatsApp ao iPhone pronto</h2>
+      </div>
+      <div class="col-body">
+        <p class="sub">
+          Sem loja, sem espera e sem enrolação. Você manda o modelo e o problema pelo WhatsApp,
+          a gente combina hora e endereço, e o técnico da BZR Tech vai até você. O conserto é feito
+          ali mesmo, dentro do carro-oficina — em minutos você já sai com o iPhone funcionando.
+        </p>
+        <ul class="how-list">
+          <li><strong>1. Fala com a gente no WhatsApp</strong><br>Descreve o problema e manda o modelo do iPhone. Orçamento na hora.</li>
+          <li><strong>2. Marcamos hora e local</strong><br>Você escolhe onde quer ser atendido: casa, trabalho, faculdade, shopping.</li>
+          <li><strong>3. Conserto na hora, no carro-oficina</strong><br>O técnico chega equipado, faz o reparo e te devolve o aparelho testado e funcionando.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- ============ (a detalhar) SERVIÇOS ============ -->
   <section style="background:#FAFAFA;">
     <div class="inner">
-      <p class="eyebrow">Serviços</p>
-      <h2 style="font-size:2rem;">O que a BZR Tech conserta</h2>
+      <h2>O que a BZR Tech conserta</h2>
       <div class="ph-neutral">seção a detalhar em seguida</div>
     </div>
   </section>
@@ -113,8 +125,7 @@
   <!-- ============ (a detalhar) FOTOS ============ -->
   <section>
     <div class="inner">
-      <p class="eyebrow">Fotos</p>
-      <h2 style="font-size:2rem;">Estrutura e material</h2>
+      <h2>Estrutura e material</h2>
       <div class="ph-neutral">seção a detalhar em seguida</div>
     </div>
   </section>
@@ -122,11 +133,47 @@
   <!-- ============ VÍDEOS — base preta ============ -->
   <section class="section-video">
     <div class="inner">
-     
+
       <h2>Veja o conserto acontecendo</h2>
-      <div class="grid g2 g-video">
-        <div class="ph-video">VÍDEO · troca de tela</div>
-        <div class="ph-video">VÍDEO · troca de bateria</div>
+
+      <!-- Carrossel: substitua os src="" pelos links do Cloudinary -->
+      <div class="video-carousel" data-carousel>
+        <button class="carousel-btn prev" type="button" aria-label="Vídeo anterior" data-carousel-prev>‹</button>
+
+        <div class="carousel-track" data-carousel-track>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 1 · troca de tela</span>
+          </div>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 2 · troca de bateria</span>
+          </div>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 3 · reparo de placa</span>
+          </div>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 4 · troca de conector de carga</span>
+          </div>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 5 · substituição de câmera</span>
+          </div>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 6 · troca de tampa traseira</span>
+          </div>
+          <div class="video-slide">
+            <video src="" controls muted playsinline preload="metadata" poster=""></video>
+            <span class="video-label">VÍDEO 7 · atendimento no local</span>
+          </div>
+        </div>
+
+        <button class="carousel-btn next" type="button" aria-label="Próximo vídeo" data-carousel-next>›</button>
+
+        <div class="carousel-dots" data-carousel-dots></div>
       </div>
     </div>
   </section>
@@ -134,18 +181,97 @@
   <!-- ============ (a detalhar) POR QUE ESCOLHER ============ -->
   <section style="background:#FAFAFA;">
     <div class="inner">
-      <p class="eyebrow">Diferenciais</p>
-      <h2 style="font-size:2rem;">Por que escolher a BZR Tech?</h2>
+      <h2>Por que escolher a BZR Tech?</h2>
       <div class="ph-neutral">seção a detalhar em seguida</div>
     </div>
   </section>
 
-  <!-- ============ (a detalhar) FAQ ============ -->
-  <section>
-    <div class="inner">
-      <p class="eyebrow">Dúvidas comuns</p>
-      <h2 style="font-size:2rem;">Perguntas frequentes</h2>
-      <div class="ph-neutral">seção a detalhar em seguida</div>
+  <!-- ============ FAQ ============ -->
+  <section class="section-faq">
+    <div class="inner inner-2col">
+      <aside class="faq-side">
+        <h2>Perguntas<br>Frequentes</h2>
+        <p class="sub">
+          Tire suas dúvidas sobre o atendimento móvel da BZR Tech.
+          Se preferir, fala direto com a gente no WhatsApp.
+        </p>
+        <a class="btn">
+          <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9-2.7-1.2-4.4-4-4.5-4.2-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.8-.1 1.5Z"/></svg>
+          Entre em contato
+        </a>
+      </aside>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>
+            <span>A BZR Tech tem loja física?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>Não. A BZR Tech é 100% móvel: o técnico vai até você em um carro-oficina totalmente equipado. Você é atendido em casa, no trabalho ou em qualquer ponto combinado — sem precisar deixar o iPhone em loja nenhuma.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Como funciona o conserto no local?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>Você chama pelo WhatsApp, a gente combina o endereço e o horário. O técnico chega, avalia o aparelho na hora e faz o reparo ali mesmo, dentro do carro. Em geral você recebe o iPhone pronto na mesma visita.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Quanto tempo leva o reparo?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>A maior parte dos serviços — troca de tela, bateria, conector de carga, câmera e tampa traseira — é resolvida em 30 a 60 minutos, no local. Casos mais complexos, como reparo de placa, o técnico avisa o prazo antes de começar.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Qual é a garantia dos serviços?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>Todo serviço da BZR Tech sai com garantia por escrito no orçamento. Trabalhamos com peças de qualidade e o prazo de garantia varia de 3 meses a 1 ano, dependendo do reparo e da peça utilizada.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Quais modelos de iPhone vocês consertam?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>Atendemos toda a linha iPhone, do 6 aos modelos mais recentes. Se tiver dúvida sobre o seu modelo específico, é só mandar uma mensagem no WhatsApp que confirmamos na hora.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Como faço para pedir um orçamento?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>Só chamar no WhatsApp informando o modelo do iPhone e o problema (ou uma foto, se preferir). O orçamento sai na hora, sem compromisso, e você decide se quer agendar o atendimento.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Quais formas de pagamento vocês aceitam?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-content">
+            <p>Aceitamos Pix, dinheiro e cartão de crédito no local. Também é possível parcelar o serviço — o técnico confirma as condições no momento do atendimento.</p>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -222,6 +348,64 @@
       var t = e.touches[0];
       if(t) setPos(t.clientX, t.clientY);
     }, {passive:true});
+  })();
+
+  // ---------- Carrossel de vídeos ----------
+  (function(){
+    var root  = document.querySelector('[data-carousel]');
+    if(!root) return;
+    var track = root.querySelector('[data-carousel-track]');
+    var prev  = root.querySelector('[data-carousel-prev]');
+    var next  = root.querySelector('[data-carousel-next]');
+    var dotsWrap = root.querySelector('[data-carousel-dots]');
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.video-slide'));
+
+    // cria os pontinhos
+    slides.forEach(function(_, i){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'carousel-dot';
+      b.setAttribute('aria-label', 'Ir para vídeo ' + (i+1));
+      b.addEventListener('click', function(){ goTo(i); });
+      dotsWrap.appendChild(b);
+    });
+    var dots = Array.prototype.slice.call(dotsWrap.querySelectorAll('.carousel-dot'));
+
+    function slideWidth(){
+      if(!slides[0]) return 0;
+      var s0 = slides[0].getBoundingClientRect();
+      var s1 = slides[1] ? slides[1].getBoundingClientRect() : null;
+      return s1 ? (s1.left - s0.left) : s0.width;
+    }
+    function currentIndex(){
+      var w = slideWidth() || 1;
+      return Math.round(track.scrollLeft / w);
+    }
+    function goTo(i){
+      var max = slides.length - 1;
+      if(i < 0) i = 0; if(i > max) i = max;
+      track.scrollTo({ left: i * slideWidth(), behavior: 'smooth' });
+    }
+    function updateDots(){
+      var i = currentIndex();
+      dots.forEach(function(d, k){ d.classList.toggle('is-active', k === i); });
+    }
+
+    prev.addEventListener('click', function(){ goTo(currentIndex() - 1); });
+    next.addEventListener('click', function(){ goTo(currentIndex() + 1); });
+    track.addEventListener('scroll', function(){
+      window.requestAnimationFrame(updateDots);
+    }, {passive:true});
+    window.addEventListener('resize', updateDots);
+    updateDots();
+
+    // pausa os outros ao dar play em um
+    var vids = track.querySelectorAll('video');
+    vids.forEach(function(v){
+      v.addEventListener('play', function(){
+        vids.forEach(function(o){ if(o !== v) o.pause(); });
+      });
+    });
   })();
 </script>
 
