@@ -218,38 +218,50 @@
       }
   }
 
-  /* ============ TOPO ============ */
-  header.topbar {
-      background: #fff;
-      padding: 18px 20px;
+  /* ============ TOPO (dentro do hero) ============ */
+  .hero header.topbar {
+      background: transparent;
+      padding: 20px 24px;
       position: relative;
-      z-index: 5;
+      z-index: 10;
   }
 
-  @media (min-width:768px) {
-      header.topbar {
-          padding: 20px 40px;
-      }
-  }
-
-  .topbar-inner {
+  .hero .topbar-inner {
       display: flex;
       align-items: center;
       gap: 14px;
       max-width: var(--maxw);
       margin: 0 auto;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 50px;
+      border: 1px solid var(--ice);
+      padding: 8px 24px 8px 24px;
   }
 
-  .logo-nav {
-      width: 120px;
+  .hero .logo-nav {
+      width: 60px;
+      color: var(--ice);
+  }
+
+  .hero .topbar .btn {
+      background: var(--ice);
+      border-color: var(--ice);
       color: var(--midnight);
+      min-height: 40px;
+      padding: 0 16px;
+      font-size: 0.95rem;
+      margin-left: 0;
   }
 
-  header.topbar .btn {
-      margin-left: auto;
-      min-height: 42px;
-      padding: 0 16px;
-      font-size: 1rem;
+  .hero .topbar .btn:hover {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: var(--ice);
+      box-shadow: none;
+      transform: none;
   }
 
   /* ============ HERO ============ */
@@ -261,6 +273,9 @@
       isolation: isolate;
       --mx: 50%;
       --my: -10%;
+      border-radius: 12px;
+      margin: 16px;
+      padding: 0;
   }
 
   .hero-grid {
@@ -318,7 +333,7 @@
   .hero-inner {
       position: relative;
       z-index: 2;
-      padding-top: 8px;
+      padding: 32px 24px 64px;
   }
 
   @media (min-width:768px) {
@@ -369,11 +384,26 @@
       color: #C8D2E6;
   }
 
+  @keyframes cta-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(241, 245, 249, 0.5); }
+      50%       { box-shadow: 0 0 0 6px rgba(241, 245, 249, 0.1); }
+  }
+
   .hero-cta {
       display: flex;
       flex-direction: column;
       gap: 12px;
       margin: 22px 0;
+  }
+
+  .hero-cta .btn {
+      animation: cta-pulse 2.4s ease-in-out infinite;
+  }
+
+  .hero-cta .btn:hover {
+      animation: none;
+      box-shadow: 0 0 0 6px rgba(241, 245, 249, 0.5);
+      transform: translateY(-2px);
   }
 
   @media (min-width:560px) {
