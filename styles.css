@@ -156,6 +156,7 @@
   }
 
   .btn:hover {
+     cursor: pointer;
       transform: translateY(-2px);
       box-shadow: 0 10px 24px rgba(0, 71, 255, .35);
   }
@@ -422,6 +423,27 @@
   }
 
   .hero-cta .btn:hover {
+    cursor: pointer;
+      animation: none;
+      box-shadow: 0 0 0 6px rgba(241, 245, 249, 0.5);
+      transform: translateY(-2px);
+  }
+
+  .video-cta {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 22px 0;
+      justify-content: center;
+      padding-top: 40px;
+  }
+
+  .video-cta .btn {
+      animation: cta-pulse 2.4s ease-in-out infinite;
+  }
+
+  .video-cta .btn:hover {
+     cursor: pointer;
       animation: none;
       box-shadow: 0 0 0 6px rgba(241, 245, 249, 0.5);
       transform: translateY(-2px);
@@ -429,6 +451,9 @@
 
   @media (min-width:560px) {
       .hero-cta {
+          flex-direction: row;
+      }
+      .video-cta {
           flex-direction: row;
       }
   }
@@ -703,6 +728,7 @@
       margin-top: 8px;
   }
   .faq-side .btn:hover {
+     cursor: pointer;
       background: #0233b3;
       border-color: #0233b3;
       box-shadow: 0 10px 24px rgba(0, 97, 255, .35);
