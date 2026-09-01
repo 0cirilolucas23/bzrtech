@@ -134,11 +134,85 @@
     </div>
   </section>
 
-  <!-- ============ (a detalhar) SERVIÇOS ============ -->
-  <section style="background:#FAFAFA;">
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="section-services" style="background:#FAFAFA;">
     <div class="inner">
-      <h2>O que a BZR Tech conserta</h2>
-      <div class="ph-neutral">seção a detalhar em seguida</div>
+      <h2 class="services-title">
+        <span class="t-strong">O que a BZR Tech</span>
+        <span class="t-soft">conserta</span>
+      </h2>
+
+      <!-- Carrossel de serviços · substitua os src="" pelas URLs Cloudinary -->
+      <div class="services-carousel" data-services>
+        <button class="s-btn s-prev" type="button" aria-label="Serviço anterior" data-services-prev>‹</button>
+
+        <div class="services-track" data-services-track>
+          <article class="service-card">
+            <img class="service-img" src="" alt="Reparo de iPhone" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">iPhones</h3>
+              <p class="service-desc">Consertamos iPhones de várias gerações — do 6 aos modelos mais recentes. Sem drama de modelo, é só chamar.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img class="service-img" src="" alt="Troca de tela" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">Troca de tela</h3>
+              <p class="service-desc">Telas de alta qualidade, troca feita no local em minutos e garantia por escrito no serviço.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img class="service-img" src="" alt="Troca de bateria" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">Troca de bateria</h3>
+              <p class="service-desc">Bateria nova com autonomia como de fábrica. Fim das quedas repentinas de porcentagem.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img class="service-img" src="" alt="Reparo de conector de carga" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">Conector de carga</h3>
+              <p class="service-desc">iPhone não carrega ou solta o cabo? Trocamos o conector ali mesmo, sem precisar levar em loja.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img class="service-img" src="" alt="Troca de câmera" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">Câmeras e lentes</h3>
+              <p class="service-desc">Câmera traseira, frontal e lentes trincadas — fotos nítidas de volta em uma única visita.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img class="service-img" src="" alt="Reparo de placa" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">Reparo de placa</h3>
+              <p class="service-desc">iPhone que não liga, sem sinal ou com curto? Diagnóstico honesto e reparo especializado.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img class="service-img" src="" alt="Troca de tampa traseira" loading="lazy">
+            <div class="service-fade"></div>
+            <div class="service-copy">
+              <h3 class="service-title">Tampa traseira</h3>
+              <p class="service-desc">Tampa trincada? Substituímos por uma nova mantendo o visual original do seu iPhone.</p>
+            </div>
+          </article>
+        </div>
+
+        <button class="s-btn s-next" type="button" aria-label="Próximo serviço" data-services-next>›</button>
+      </div>
     </div>
   </section>
 
@@ -167,7 +241,7 @@
           </div>
           <div class="video-slide">
             <video src="https://res.cloudinary.com/dtjnyzbou/video/upload/v1788265041/bzrtech/Troca_de_tampa_12_pro_maxx_yxwwf7.mp4" controls muted playsinline preload="metadata" poster=""></video>
-            <span class="video-label">Troca de tampa iPhone 12 Pro Max</span>
+            <span class="video-label">Troca de tampa iPhone</span>
           </div>
           <div class="video-slide">
             <video src="https://res.cloudinary.com/dtjnyzbou/video/upload/v1788264604/bzrtech/Troca_de_bateria_l3onpc.mp4" controls muted playsinline preload="metadata" poster=""></video>
@@ -175,7 +249,7 @@
           </div>
           <div class="video-slide">
             <video src="https://res.cloudinary.com/dtjnyzbou/video/upload/v1788264433/bzrtech/Troca_de_lente_b2zhho.mov" controls muted playsinline preload="metadata" poster=""></video>
-            <span class="video-label">Troca de lente iPhone 14 Pro</span>
+            <span class="video-label">Troca de lente iPhone</span>
           </div>
           <!-- <div class="video-slide">
             <video src="" controls muted playsinline preload="metadata" poster=""></video>
@@ -189,7 +263,6 @@
 
         <button class="carousel-btn next" type="button" aria-label="Próximo vídeo" data-carousel-next>›</button>
 
-        <div class="carousel-dots" data-carousel-dots></div>
         <div class="video-cta">
           <a class="btn" href="https://wa.link/k1h3nd" target="_blank" rel="noopener noreferrer">
             <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9-2.7-1.2-4.4-4-4.5-4.2-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.8-.1 1.5Z"/></svg>
@@ -201,11 +274,39 @@
     </div>
   </section>
 
-  <!-- ============ (a detalhar) POR QUE ESCOLHER ============ -->
-  <section style="background:#FAFAFA;">
-    <div class="inner">
-      <h2>Por que escolher a BZR Tech?</h2>
-      <div class="ph-neutral">seção a detalhar em seguida</div>
+  <!-- ============ POR QUE ESCOLHER ============ -->
+  <section class="section-why" style="background:#FAFAFA;">
+    <div class="inner inner-why">
+
+      <div class="why-head">
+        <div class="why-title-col">
+          <p class="eyebrow">Por que a BZR Tech</p>
+          <h2 class="why-title">
+            <span class="t-strong">Sem loja, sem espera,</span>
+            <span class="t-soft">o técnico vai até você.</span>
+          </h2>
+        </div>
+        <div class="why-desc-col">
+          <p class="why-desc">
+            A BZR Tech nasceu pra tirar você da fila de assistência. Somos 100% móveis:
+            atendemos por WhatsApp, marcamos hora e conserto do seu iPhone é feito
+            ali mesmo, dentro do carro-oficina. Sem deixar o aparelho pra depois,
+            sem enrolação com prazo. Ou seja, você acompanha o serviço acontecendo.
+          </p>
+          <div class="why-chips">
+            <span class="why-chip">Atendimento no local</span>
+            <span class="why-chip">Peças de qualidade</span>
+            <span class="why-chip">Garantia por escrito</span>
+            <span class="why-chip">Orçamento na hora</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- substitua o src="" pela URL do Cloudinary (foto horizontal do técnico/atendimento) -->
+      <div class="why-photo">
+        <img src="" alt="Técnico da BZR Tech consertando iPhone no carro-oficina" loading="lazy">
+      </div>
+
     </div>
   </section>
 
@@ -408,61 +509,126 @@
     }, {passive:true});
   })();
 
-  // ---------- Carrossel de vídeos ----------
-  (function(){
-    var root  = document.querySelector('[data-carousel]');
+  // ---------- Carrossel INFINITO (transform + CSS transition, sem scroll) ----------
+  function initInfiniteCarousel(root, opts){
     if(!root) return;
-    var track = root.querySelector('[data-carousel-track]');
-    var prev  = root.querySelector('[data-carousel-prev]');
-    var next  = root.querySelector('[data-carousel-next]');
-    var dotsWrap = root.querySelector('[data-carousel-dots]');
-    var slides = Array.prototype.slice.call(track.querySelectorAll('.video-slide'));
+    opts = opts || {};
+    var track = root.querySelector(opts.trackSelector);
+    var prev  = root.querySelector(opts.prevSelector);
+    var next  = root.querySelector(opts.nextSelector);
+    if(!track || !prev || !next) return;
 
-    // cria os pontinhos
-    slides.forEach(function(_, i){
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'carousel-dot';
-      b.setAttribute('aria-label', 'Ir para vídeo ' + (i+1));
-      b.addEventListener('click', function(){ goTo(i); });
-      dotsWrap.appendChild(b);
+    var originals = Array.prototype.slice.call(track.children).filter(function(el){
+      return el.matches(opts.slideSelector);
     });
-    var dots = Array.prototype.slice.call(dotsWrap.querySelectorAll('.carousel-dot'));
+    var N = originals.length;
+    if(N < 2) return;
+
+    // Encapsula os slides numa "strip" que é o que sofre translate3d
+    var strip = document.createElement('div');
+    strip.className = 'carousel-strip';
+    originals.forEach(function(s){ strip.appendChild(s); });
+    track.appendChild(strip);
+
+    // Clones nas duas pontas: [lastClone, s1..sN, firstClone]
+    var firstClone = originals[0].cloneNode(true);
+    var lastClone  = originals[N - 1].cloneNode(true);
+    firstClone.setAttribute('aria-hidden', 'true');
+    lastClone.setAttribute('aria-hidden', 'true');
+    strip.appendChild(firstClone);
+    strip.insertBefore(lastClone, originals[0]);
+
+    var index = 1;              // 0=lastClone, 1..N=reais, N+1=firstClone
+    var isAnimating = false;
 
     function slideWidth(){
-      if(!slides[0]) return 0;
-      var s0 = slides[0].getBoundingClientRect();
-      var s1 = slides[1] ? slides[1].getBoundingClientRect() : null;
-      return s1 ? (s1.left - s0.left) : s0.width;
+      var kids = strip.children;
+      if(kids.length < 2) return kids[0] ? kids[0].getBoundingClientRect().width : 0;
+      var a = kids[0].getBoundingClientRect();
+      var b = kids[1].getBoundingClientRect();
+      return b.left - a.left;
     }
-    function currentIndex(){
-      var w = slideWidth() || 1;
-      return Math.round(track.scrollLeft / w);
+
+    function apply(smooth){
+      var offset = -index * slideWidth();
+      if(!smooth){
+        // teletransporte instantâneo: desliga a transição, aplica, força reflow, restaura
+        strip.style.transition = 'none';
+        strip.style.transform  = 'translate3d(' + offset + 'px, 0, 0)';
+        void strip.offsetHeight;
+        strip.style.transition = '';  // volta a herdar da CSS
+      } else {
+        strip.style.transform  = 'translate3d(' + offset + 'px, 0, 0)';
+      }
     }
+
     function goTo(i){
-      var max = slides.length - 1;
-      if(i < 0) i = 0; if(i > max) i = max;
-      track.scrollTo({ left: i * slideWidth(), behavior: 'smooth' });
-    }
-    function updateDots(){
-      var i = currentIndex();
-      dots.forEach(function(d, k){ d.classList.toggle('is-active', k === i); });
+      if(isAnimating) return;
+      isAnimating = true;
+      index = i;
+      apply(true);
     }
 
-    prev.addEventListener('click', function(){ goTo(currentIndex() - 1); });
-    next.addEventListener('click', function(){ goTo(currentIndex() + 1); });
-    track.addEventListener('scroll', function(){
-      window.requestAnimationFrame(updateDots);
-    }, {passive:true});
-    window.addEventListener('resize', updateDots);
-    updateDots();
+    // Fim da animação → checa se caiu em clone e reposiciona sem animar
+    strip.addEventListener('transitionend', function(e){
+      if(e.target !== strip || e.propertyName !== 'transform') return;
+      if(index === 0){
+        index = N;
+        apply(false);
+      } else if(index === N + 1){
+        index = 1;
+        apply(false);
+      }
+      isAnimating = false;
+    });
 
-    // pausa os outros ao dar play em um
-    var vids = track.querySelectorAll('video');
+    prev.addEventListener('click', function(){ goTo(index - 1); });
+    next.addEventListener('click', function(){ goTo(index + 1); });
+
+    // Posição inicial (aguarda 2 rAFs pra medir slideWidth corretamente)
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){ apply(false); });
+    });
+
+    // Reposiciona ao redimensionar (sem animar)
+    window.addEventListener('resize', function(){
+      apply(false);
+    });
+
+    return {
+      track: track,
+      strip: strip,
+      slides: Array.prototype.slice.call(strip.querySelectorAll(opts.slideSelector))
+    };
+  }
+
+  // ---------- Carrossel de vídeos ----------
+  (function(){
+    var root = document.querySelector('[data-carousel]');
+    var api = initInfiniteCarousel(root, {
+      trackSelector: '[data-carousel-track]',
+      prevSelector:  '[data-carousel-prev]',
+      nextSelector:  '[data-carousel-next]',
+      slideSelector: '.video-slide'
+    });
+    if(!api) return;
+    // pausa os outros ao dar play em um (inclui clones)
+    var vids = api.track.querySelectorAll('video');
     vids.forEach(function(v){
       v.addEventListener('play', function(){
         vids.forEach(function(o){ if(o !== v) o.pause(); });
       });
+    });
+  })();
+
+  // ---------- Carrossel de serviços ----------
+  (function(){
+    var root = document.querySelector('[data-services]');
+    initInfiniteCarousel(root, {
+      trackSelector: '[data-services-track]',
+      prevSelector:  '[data-services-prev]',
+      nextSelector:  '[data-services-next]',
+      slideSelector: '.service-card'
     });
   })();
 </script>
