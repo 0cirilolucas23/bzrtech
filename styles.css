@@ -289,15 +289,25 @@
   /* ============ HERO ============ */
   .hero {
       position: relative;
-      background: var(--midnight);
+      background-color: var(--midnight);
       color: #fff;
       overflow: hidden;
       isolation: isolate;
       --mx: 50%;
       --my: -10%;
       border-radius: 12px;
-      margin: 16px;
+      margin: 100px 16px 16px; /* espaço pro navbar fixo ficar acima do hero, sem sobrepor a foto */
       padding: 0;
+  }
+
+  /* No mobile a foto entra como elemento (hero-img-slot) dentro do conteúdo, não como bg da section */
+  @media (min-width:768px) {
+      .hero {
+          background-image: url('/img/fotobzr2.webp');
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: 66% 22%; /* puxa a foto pra direita e sobe o enquadramento pra não cortar a cabeça */
+      }
   }
 
   .hero-grid {
@@ -322,16 +332,40 @@
       position: absolute;
       inset: -15%;
       background:
-          radial-gradient(32% 26% at 18% 22%, rgba(0, 71, 255, .5), transparent 65%),
-          radial-gradient(26% 22% at 78% 16%, rgba(0, 71, 255, .32), transparent 65%),
-          radial-gradient(34% 30% at 65% 78%, rgba(0, 71, 255, .4), transparent 65%),
-          radial-gradient(30% 28% at 12% 82%, rgba(0, 71, 255, .28), transparent 65%),
-          radial-gradient(34% 30% at 65% 78%, rgba(0, 71, 255, .40), transparent 65%),
-          radial-gradient(60% 18% at 25% 47%, rgba(0, 71, 255, .38), transparent 65%),
-          var(--midnight);
+          radial-gradient(32% 26% at 18% 22%, rgba(0, 71, 255, .32), transparent 65%),
+          radial-gradient(26% 22% at 78% 16%, rgba(0, 71, 255, .20), transparent 65%),
+          radial-gradient(34% 30% at 65% 78%, rgba(0, 71, 255, .26), transparent 65%),
+          radial-gradient(30% 28% at 12% 82%, rgba(0, 71, 255, .18), transparent 65%),
+          radial-gradient(34% 30% at 65% 78%, rgba(0, 71, 255, .26), transparent 65%),
+          radial-gradient(60% 18% at 25% 47%, rgba(0, 71, 255, .24), transparent 65%);
       filter: blur(60px) saturate(115%);
-      animation: meshDrift 8s ease-in-out infinite alternate;
+      animation: meshDrift 22s ease-in-out infinite alternate;
       z-index: -1;
+  }
+
+  /* Scrim: reforça contraste do lado do texto. No mobile fica atrás do hero-img-slot (que é
+     filho de .hero-inner, z-index 2), então nunca escurece a foto do rapaz. */
+  .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg,
+          rgba(4, 8, 22, .35) 0%,
+          rgba(4, 8, 22, .62) 60%,
+          rgba(4, 8, 22, .8) 100%);
+  }
+
+  @media (min-width:768px) {
+      .hero-scrim {
+          /* ângulo na direção do texto (canto superior esquerdo), some rápido — só o suficiente
+             pra legibilidade, sem tampar a mão com os iPhones quebrados atrás do texto */
+          background: linear-gradient(108deg,
+              rgba(4, 8, 22, .58) 0%,
+              rgba(4, 8, 22, .36) 26%,
+              rgba(4, 8, 22, .14) 45%,
+              rgba(4, 8, 22, 0) 62%);
+      }
   }
 
   @keyframes meshDrift {
@@ -339,7 +373,7 @@
           transform: translate3d(0, 100px, 0) scale(1);
       }
 
-      
+
 
       100% {
           transform: translate3d(15px, -700px, 10px) scale(1) rotateX(2deg) rotateY(25deg)   ;
@@ -355,15 +389,16 @@
   .hero-inner {
       position: relative;
       z-index: 2;
-      padding: 96px 24px 64px; /* topo maior por causa da navbar fixa */
+      padding: 16px 24px 32px; /* navbar já fica fora do hero (margin-top do .hero cuida disso) */
   }
 
   @media (min-width:768px) {
       .hero-inner {
           display: grid;
-          grid-template-columns: 1.05fr .95fr;
-          gap: 56px;
+          grid-template-columns: 1.05fr 1.2fr;
+          gap: 48px;
           align-items: center;
+          padding: 140px 24px 100px; /* box mais alto = background-size:cover corta menos a foto no topo */
       }
 
       .hero-inner .hero-text {
@@ -375,26 +410,21 @@
       }
   }
 
-  .hero-img {
-      border-radius: var(--radius);
-      border: 1px solid rgba(255, 255, 255, .14);
-      background: linear-gradient(145deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02));
-      aspect-ratio: 4/3;
-      min-height: 220px;
-      max-height: 420px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(255, 255, 255, .45);
-      font-size: 1rem;
-      text-align: center;
-      padding: 20px;
-      margin-top: 28px;
+  /* Mobile: foto do rapaz entra como elemento próprio (não como bg da section), sempre
+     acima do hero-scrim (que é irmão de .hero-inner) — nunca fica escurecida. */
+  .hero-img-slot {
+      width: min(98%, 420px);
+      height: 300px; /* altura curta de propósito: texto sobe e já aparece ao abrir a tela */
+      margin: 0 auto 8px;
+      background-image: url("/img/fotobzrmobile.webp");
+      background-size: cover; /* enquadra rosto/mãos, corta o excesso embaixo (não a cabeça) */
+      background-position: center top;
+      background-repeat: no-repeat;
   }
 
   @media (min-width:768px) {
-      .hero-img {
-          margin-top: 0;
+      .hero-img-slot {
+          display: none; /* no desktop a foto já é o background inteiro da section */
       }
   }
 
@@ -404,6 +434,14 @@
 
   .hero .sub {
       color: #C8D2E6;
+  }
+
+  /* contraste garantido mesmo onde o scrim é fraco (área da foto atrás do texto) */
+  .hero h1,
+  .hero .sub,
+  .hero .eyebrow,
+  .hero .chip {
+      text-shadow: 0 2px 14px rgba(0, 0, 0, .55), 0 1px 3px rgba(0, 0, 0, .6);
   }
 
   @keyframes cta-pulse {
