@@ -4,7 +4,7 @@
       --cobalt-deep: #001C66;
       --ice: #F1F5F9;
       --silver: #D9D9D9;
-      --midnight: # con;
+      --midnight: #121212;
       --graphite: #6B7280;
 
       --font-body: 'Inter', system-ui, sans-serif;
@@ -192,7 +192,6 @@
       width: min(92%, var(--maxw));
       z-index: 100;
       padding: 0;
-      mix-blend-mode: exclusion;
   }
 
   .topbar-inner {
