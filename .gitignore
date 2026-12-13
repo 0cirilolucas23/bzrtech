@@ -1,0 +1,9 @@
+# Pasta local de imagens — servidas via Netlify (depois migrar pro R2 da Growfy)
+imagensbz/
+
+# Arquivo-fonte do preloader, já integrado no index.html
+preloader-demo_Bz.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
